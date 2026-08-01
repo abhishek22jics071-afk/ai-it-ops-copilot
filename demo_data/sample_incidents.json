@@ -1,0 +1,8 @@
+[
+  {"server_id": "web-server-01", "role": "web", "reason": "CPU at 96.5% (threshold 85%)", "cpu_percent": 96.5, "memory_percent": 90.7, "disk_percent": 72.5, "service_up": true, "action_taken": "reboot_server", "action_success": true, "time_str": "2026-07-31 22:14:02"},
+  {"server_id": "web-server-01", "role": "web", "reason": "Service is down", "cpu_percent": 12.4, "memory_percent": 40.1, "disk_percent": 73.0, "service_up": false, "action_taken": "restart_service", "action_success": true, "time_str": "2026-07-31 23:02:47"},
+  {"server_id": "db-server-01", "role": "database", "reason": "Disk at 92.1% (threshold 90%)", "cpu_percent": 45.2, "memory_percent": 65.0, "disk_percent": 92.1, "service_up": true, "action_taken": "clear_disk_space", "action_success": true, "time_str": "2026-08-01 01:11:19"},
+  {"server_id": "app-server-01", "role": "application", "reason": "Memory at 94.3% (threshold 90%)", "cpu_percent": 55.0, "memory_percent": 94.3, "disk_percent": 60.2, "service_up": true, "action_taken": "reboot_server", "action_success": true, "time_str": "2026-08-01 02:47:55"},
+  {"server_id": "web-server-01", "role": "web", "reason": "CPU at 91.2% (threshold 85%)", "cpu_percent": 91.2, "memory_percent": 88.4, "disk_percent": 74.1, "service_up": true, "action_taken": "reboot_server", "action_success": true, "time_str": "2026-08-01 03:30:08"},
+  {"server_id": "web-server-02", "role": "web", "reason": "Service is down", "cpu_percent": 8.1, "memory_percent": 30.5, "disk_percent": 68.9, "service_up": false, "action_taken": "restart_service", "action_success": false, "time_str": "2026-08-01 04:05:33"}
+]

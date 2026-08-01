@@ -1,0 +1,6 @@
+# No third-party packages are strictly required — this project uses only
+# the Python standard library (urllib, sqlite3, json, statistics) so it
+# has zero install friction and no dependency risk.
+#
+# Nothing to install. If you want to extend it later:
+#   pip install python-dotenv   # to load .env files automatically
